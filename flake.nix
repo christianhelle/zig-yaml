@@ -30,7 +30,7 @@
       system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
-        zig = inputs.zig.packages.${system}.master;
+        zig = inputs.zig.packages.${system}."0.16.0";
         zls = inputs.zls.packages.${system}.default.overrideAttrs (old: {
           nativeBuildInputs = [ zig ];
         });
